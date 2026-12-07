@@ -1,0 +1,23 @@
+Switch1#show running-config
+Building configuration...
+
+Current configuration : 1695 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname Switch1
+!
+enable secret 5 <REDACTED>
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
