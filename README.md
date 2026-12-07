@@ -115,7 +115,7 @@ Details: [troubleshooting](troubleshooting/01-switch2-vlans-missing.md)
 
 ## Lessons Learned
 
-> Rewrite these in your own words before publishing.
+> That i have learn into this project
 
 - Each switch keeps its own VLAN database, so VLANs must be created on every switch.
 - `show vlan brief` and `show interfaces trunk` quickly show whether ports and trunks are correct.
